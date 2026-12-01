@@ -34,7 +34,7 @@ All Common Core projects live together in **[CoreCurriculum](https://github.com/
 | [push_swap](https://github.com/berke-alca/CoreCurriculum/tree/main/push_swap) | Sorts integers with two stacks and a small set of operations, in as few moves as possible | ✅ |
 | [python00](https://github.com/berke-alca/CoreCurriculum/tree/main/python00) | My first Python module: the basics of the language, from syntax and data types to functions | ✅ |
 | [python01](https://github.com/berke-alca/CoreCurriculum/tree/main/python01) | My second Python module: object-oriented programming with classes, built around a small garden simulation | ✅ |
-| python02 | My third Python module, building on the object-oriented basics from python01 | 🔄 |
+| [python02](https://github.com/berke-alca/CoreCurriculum/tree/main/python02) | My third Python module, building on the object-oriented basics from python01 | 🔄 |
 
 ## 🏊 42 Piscine
 
