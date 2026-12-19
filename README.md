@@ -4,7 +4,7 @@ Software engineering student at **[42 Heilbronn](https://www.42heilbronn.de)**, 
 
 At 42 there are no teachers and no lectures: I learn by building projects from a written subject, testing them myself and defending them in peer evaluations with other students.
 
-- 🔨 **Currently working on:** `python03`
+- 🔨 **Currently working on:** `python03` & `python05`
 - 🌱 **Learning:** C, Python, memory management and Unix
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Berke%20Alca-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/berke-alca-11a065178)
@@ -36,6 +36,7 @@ All Common Core projects live together in **[CoreCurriculum](https://github.com/
 | [python01](https://github.com/berke-alca/CoreCurriculum/tree/main/python01) | My second Python module: object-oriented programming with classes, built around a small garden simulation | ✅ |
 | [python02](https://github.com/berke-alca/CoreCurriculum/tree/main/python02) | My third Python module, building on the object-oriented basics from python01 | ✅ |
 | [python03](https://github.com/berke-alca/CoreCurriculum/tree/main/python03) | My fourth Python module: command-line arguments, lists, tuples and sets, with error handling for invalid input | 🔄 |
+| [python05](https://github.com/berke-alca/CoreCurriculum/tree/main/python05) | My sixth Python module: virtual environments and package management, starting with a check whether Python runs in an isolated environment | 🔄 |
 
 ## 🏊 42 Piscine
 
